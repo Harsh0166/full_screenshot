@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "Full ScreenShot",
+    "description": "Take Full ScreenShot",
+    "version": "1.0",
+    "permissions":["contextMenus","activeTab","downloads"],
+    "background":{
+        "service_worker": "background.js"
+    }
+}
